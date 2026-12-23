@@ -1,4 +1,1 @@
-<resources>
-    <string name="app_name">Stick Turbo</string>
-    <string name="accessibility_description">Sends repeated left-right swipe gestures when started by the user.</string>
-</resources>
+<resources><string name="app_name">Stick Turbo</string><string name="accessibility_description">Performs user-started repeated movement gestures.</string></resources>
