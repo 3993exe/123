@@ -39,7 +39,7 @@ class TurboAccessibilityService : AccessibilityService() {
         activeGesture = false
     }
 
-    private val loop = object : Runnable {
+    private val loop: Runnable = object : Runnable {
         override fun run() {
             if (!running || activeGesture) return
             val dm = resources.displayMetrics
