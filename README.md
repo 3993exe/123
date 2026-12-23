@@ -1,1 +1,0 @@
-# Stick Turbo v2\nDark UI, speed/amplitude sliders, draggable TURBO/STOP overlay. Build via GitHub Actions workflow; download artifact StickTurbo-v2-debug. Enable overlay permission and Accessibility service. Actual gesture rate is limited by Android; test in training mode. This is a prototype using repeated short swipes around approximate lower-left joystick coordinates.\n
