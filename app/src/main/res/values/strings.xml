@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Stick Turbo</string>
+    <string name="accessibility_description">Performs the swipe sequence configured by the user.</string>
+</resources>
